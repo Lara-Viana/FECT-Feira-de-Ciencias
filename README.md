@@ -37,7 +37,7 @@ Escolha **uma** das duas formas de baixar:
 
   ```bash
   git clone https://github.com/Lara-Viana/FECT-Feira-de-Ciencias.git
-  cd App-FECT-Feira-de-Ciencias
+  cd FECT-Feira-de-Ciencias
   ```
 
 - **Sem Git:** abra <https://github.com/Lara-Viana/FECT-Feira-de-Ciencias> → botão verde **Code** →
