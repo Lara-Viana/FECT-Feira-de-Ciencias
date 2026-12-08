@@ -36,11 +36,11 @@ Escolha **uma** das duas formas de baixar:
 - **Com Git** (precisa do [Git](https://git-scm.com) instalado):
 
   ```bash
-  git clone https://github.com/Lara-Viana/App-FECT-Feira-de-Ciencias.git
+  git clone https://github.com/Lara-Viana/FECT-Feira-de-Ciencias.git
   cd App-FECT-Feira-de-Ciencias
   ```
 
-- **Sem Git:** abra <https://github.com/Lara-Viana/App-FECT-Feira-de-Ciencias> → botão verde **Code** →
+- **Sem Git:** abra <https://github.com/Lara-Viana/FECT-Feira-de-Ciencias> → botão verde **Code** →
   **Download ZIP**. Extraia o `.zip` e abra um terminal dentro da pasta extraída (a que tem o arquivo `package.json`).
 
 > **Windows:** se aparecer o erro `Filename too long`, baixe em uma pasta de caminho curto (ex.: `C:\projetos`)
